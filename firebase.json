@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "us-east1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "otp-chating-app",
+          "appId": "1:1044769728111:android:ab3c938e3ab50a63520f9a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "otp-chating-app",
+          "configurations": {
+            "android": "1:1044769728111:android:ab3c938e3ab50a63520f9a",
+            "ios": "1:1044769728111:ios:9da38ed38f5773bf520f9a"
+          }
+        }
+      }
+    }
+  }
+}

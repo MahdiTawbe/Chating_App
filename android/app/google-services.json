@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044769728111",
+    "project_id": "otp-chating-app",
+    "storage_bucket": "otp-chating-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044769728111:android:ab3c938e3ab50a63520f9a",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv21lctapChCgCAU7p05xoUVuxJPxj0LE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
